@@ -1,4 +1,4 @@
-# [Open the live Air Quality & Wind Explorer](https://brody234.github.io/air-quality-wind-explorer/)
+# [Open the Air Quality & Wind Explorer](https://brody234.github.io/air-quality-wind-explorer/)
 
 - Explore hourly U.S. EPA PM2.5 and wind observations from 2022 through 2025.
 - Choose up to 31 days at a time or jump to one of four wildfire-smoke event presets.
