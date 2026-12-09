@@ -1,0 +1,251 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Air Quality & Wind Explorer</title>
+
+    <link rel="stylesheet" href="style.css?v=box-zoom">
+
+    <!-- D3 -->
+    <script src="https://d3js.org/d3.v7.min.js"></script>
+
+    <!-- Used to convert US TopoJSON into GeoJSON -->
+    <script src="https://cdn.jsdelivr.net/npm/topojson-client@3"></script>
+</head>
+
+<body>
+
+<div class="dashboard">
+
+    <!-- ================= FILTERS ================= -->
+    <section class="filter-panel">
+        <form id="dateRange" class="date-range">
+            <div class="filter-group">
+                <label for="startDate">Start date (UTC)</label>
+                <input id="startDate" type="date" required>
+            </div>
+            <div class="filter-group">
+                <label for="endDate">End date (UTC)</label>
+                <input id="endDate" type="date" required>
+            </div>
+            <button id="applyRange" type="submit">Apply dates</button>
+            <div class="filter-group">
+                <label for="smokeEvent">Example event</label>
+                <select id="smokeEvent">
+                    <option value="">Choose an event</option>
+                    <option value="2023-06-04:2023-06-10">Jun 2023 · Northeast</option>
+                    <option value="2023-07-13:2023-07-19">Jul 2023 · Great Lakes</option>
+                    <option value="2025-08-02:2025-08-07">Aug 2025 · New England</option>
+                    <option value="2022-09-09:2022-09-16">Sep 2022 · Cedar Creek</option>
+                </select>
+            </div>
+        </form>
+
+
+        <div class="filter-group">
+            <label for="regionFilter">Region</label>
+
+            <select id="regionFilter">
+                <option value="All">United States</option>
+                <option value="Northeast">Northeast</option>
+                <option value="Midwest">Midwest</option>
+                <option value="South">South</option>
+                <option value="West">West</option>
+            </select>
+        </div>
+
+
+        <div class="filter-group">
+            <label for="pmFilter">PM2.5 threshold</label>
+
+            <select id="pmFilter">
+                <option value="0">All measurements</option>
+                <option value="15">15+ µg/m³</option>
+                <option value="25">25+ µg/m³</option>
+                <option value="35">35+ µg/m³</option>
+            </select>
+        </div>
+
+
+        <div class="filter-group">
+            <label for="windMode">Wind arrows</label>
+            <select id="windMode">
+                <option value="magnitude">Magnitude</option>
+                <option value="no-magnitude" selected>No magnitude</option>
+                <option value="hide">Hide</option>
+            </select>
+        </div>
+
+        <button id="resetButton">
+            Reset Filters
+        </button>
+
+    </section>
+    <p id="dataStatus" class="data-status" role="status" aria-live="polite" hidden></p>
+
+    <!-- ================= MAIN CONTENT ================= -->
+    <main class="main-grid">
+
+        <!-- ================= MAP ================= -->
+        <section class="card map-card">
+
+            <div class="card-header">
+                <div>
+                    <h2>Distance-weighted PM2.5</h2>
+                    <p>
+                        Drag a box to zoom; click outside it to reset. Click inside to select the nearest station.
+                    </p>
+                </div>
+
+                <div id="currentDate" class="current-date"></div>
+            </div>
+
+
+            <div class="map-wrapper map-loading">
+
+                <svg
+                    id="map"
+                    viewBox="0 0 900 520"
+                    preserveAspectRatio="xMidYMid meet">
+                </svg>
+
+
+                <div id="mapLoading" class="map-loading-overlay" role="status" aria-label="Loading map data">
+                    <span class="map-loading-spinner" aria-hidden="true"></span>
+                </div>
+
+                <!-- PM LEGEND -->
+                <div class="map-legend">
+
+                    <div class="legend-title">
+                        Estimated PM2.5 (µg/m³)
+                    </div>
+
+                    <div class="legend-gradient"></div>
+
+                    <div class="legend-values log-legend" aria-label="Log base two scale">
+                        <span data-pm="0">0</span>
+                        <span data-pm="5">5</span>
+                        <span data-pm="25">25</span>
+                        <span data-pm="150">≥150</span>
+                    </div>
+
+                    <div class="surface-note">Log₂ color scale. Colors are estimates between stations. Hover for the estimate and the nearest station’s observed value.</div>
+                    <div class="wind-grid-key"><span aria-hidden="true">→</span> <span id="windStatus"></span></div>
+
+                </div>
+
+            </div>
+
+
+            <!-- TIME SLIDER -->
+            <div class="time-control">
+
+                <div>
+                    <strong>Time</strong>
+                    <span id="sliderDate"></span>
+                </div>
+
+                <div class="time-bar-row">
+                    <div class="playback-controls" role="group" aria-label="Map playback">
+                        <button id="playTime" type="button" aria-label="Play the selected time range" aria-pressed="false" title="Play from the timeline marker to the end" disabled>
+                            <svg class="playback-icon playback-icon-start" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path fill="currentColor" d="M8 4.5 20 12 8 19.5Z"/></svg>
+                            <svg class="playback-icon playback-icon-stop" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><rect fill="currentColor" x="7" y="5" width="3.5" height="14" rx="0.8"/><rect fill="currentColor" x="13.5" y="5" width="3.5" height="14" rx="0.8"/></svg>
+                        </button>
+                        <button id="loopTime" type="button" aria-label="Loop" aria-pressed="false" title="Repeat when playback reaches the end" disabled>
+                            <svg class="playback-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="M18 3l3 3-3 3M3 11V9a3 3 0 0 1 3-3h15M6 21l-3-3 3-3m15-2v2a3 3 0 0 1-3 3H3"/></svg>
+                        </button>
+                        <button id="halfSpeed" type="button" aria-label="Half-speed playback" aria-pressed="false" title="Use half speed">0.5×</button>
+                    </div>
+                    <div class="time-scrubber">
+                        <input
+                            id="timeSlider"
+                            type="range"
+                            min="0"
+                            max="0"
+                            step="1"
+                            value="0"
+                            disabled
+                            aria-label="Select UTC hour"
+                        >
+
+                        <div class="slider-endpoints">
+                            <span id="sliderStart"></span>
+                            <span id="sliderEnd"></span>
+                        </div>
+                    </div>
+                </div>
+
+            </div>
+
+        </section>
+
+
+        <aside class="map-sidebar" aria-label="County ranking and station trend">
+            <!-- ================= RANKING ================= -->
+            <section class="card ranking-card">
+
+                <div class="card-header">
+                    <div>
+                        <h2>Highest PM2.5 by County</h2>
+                        <p>Top 25 · Highest station reading this hour</p>
+                    </div>
+                </div>
+
+
+                <div class="ranking-scroll" tabindex="0" role="region" aria-label="Top 25 counties; scroll for more rows">
+                    <table id="rankingTable">
+
+                        <thead>
+                            <tr>
+                                <th>#</th>
+                                <th>County, state</th>
+                                <th>PM2.5</th>
+                            </tr>
+                        </thead>
+
+                        <tbody></tbody>
+
+                    </table>
+                </div>
+
+                <div class="ranking-note">
+                    One row per county. Click to see the trend for the station with that county’s highest reading.
+                </div>
+
+            </section>
+
+
+            <!-- ================= TIME SERIES ================= -->
+            <section class="card chart-card compact-trend">
+
+                <div class="card-header">
+                    <div>
+                        <h2>PM2.5 Over Time</h2>
+                        <p id="selectedLocationLabel"></p>
+                    </div>
+                </div>
+
+                <svg
+                    id="trendChart"
+                    viewBox="0 0 400 190">
+                </svg>
+
+            </section>
+        </aside>
+
+    </main>
+
+</div>
+
+
+<!-- ================= TOOLTIP ================= -->
+<div id="tooltip" class="tooltip"></div>
+
+
+<script src="script.js?v=github-pages"></script>
+
+</body>
+</html>

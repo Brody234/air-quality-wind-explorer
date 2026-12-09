@@ -1,0 +1,13 @@
+year,epa_product,file,source_url,zip_bytes,sha256,csv_member,csv_uncompressed_bytes
+2022,88101,hourly_88101_2022.zip,https://aqs.epa.gov/aqsweb/airdata/hourly_88101_2022.zip,75836309,f42535eedec14ba722b0dfbb02c5cda3305c1107b4eb4fb3fed20cc79153aba4,hourly_88101_2022.csv,2626886093
+2022,88502,hourly_88502_2022.zip,https://aqs.epa.gov/aqsweb/airdata/hourly_88502_2022.zip,17216626,6b2553719834f633570bffd4a21d51aa2d4f06c69d1ba6e1aca818c6e2236174,hourly_88502_2022.csv,626031170
+2022,WIND,hourly_WIND_2022.zip,https://aqs.epa.gov/aqsweb/airdata/hourly_WIND_2022.zip,93449128,baa20183c879c5997b9fec8ed2e538d5ce3c3296ac77de9ee6a29f97f7c5a627,hourly_WIND_2022.csv,2740440098
+2023,88101,hourly_88101_2023.zip,https://aqs.epa.gov/aqsweb/airdata/hourly_88101_2023.zip,76998372,32ec38a1dce00d2ea055d43f84b9abf5e09c5a11738c844d2afd294fe896b99f,hourly_88101_2023.csv,2625915829
+2023,88502,hourly_88502_2023.zip,https://aqs.epa.gov/aqsweb/airdata/hourly_88502_2023.zip,15188269,ef8a409e2fc23937830c0828990173a83979912112121bfda04084c6c2de9cf1,hourly_88502_2023.csv,549983424
+2023,WIND,hourly_WIND_2023.zip,https://aqs.epa.gov/aqsweb/airdata/hourly_WIND_2023.zip,89257687,3bb5a1cf9e314f156af3da9e1618705974409b437843d1389d38c4cdefb2042d,hourly_WIND_2023.csv,2637276708
+2024,88101,hourly_88101_2024.zip,https://aqs.epa.gov/aqsweb/airdata/hourly_88101_2024.zip,66347589,d5cae2dc878c6b97c2d80e7583bc6c930562012ff129df9db604262fda465c38,hourly_88101_2024.csv,2365678973
+2024,88502,hourly_88502_2024.zip,https://aqs.epa.gov/aqsweb/airdata/hourly_88502_2024.zip,13862744,8e653ba362dc274c61409936437b586f6c9b4a78bbf6772c092657ea1abb3007,hourly_88502_2024.csv,504500487
+2024,WIND,hourly_WIND_2024.zip,https://aqs.epa.gov/aqsweb/airdata/hourly_WIND_2024.zip,89265039,c17587263336fc753e916b33c298aa06624a9653f6843e2686779bfed6ae5731,hourly_WIND_2024.csv,2644532375
+2025,88101,hourly_88101_2025.zip,https://aqs.epa.gov/aqsweb/airdata/hourly_88101_2025.zip,68558274,6ba1444c76a0ce2e6b72016c6c688875c1a690782549b3bb5f99f67db4221ac2,hourly_88101_2025.csv,2440604908
+2025,88502,hourly_88502_2025.zip,https://aqs.epa.gov/aqsweb/airdata/hourly_88502_2025.zip,12784381,0ce4a6d14fba6e506f1e96ffccd95a783b24682c352da7e0e017925bc5383641,hourly_88502_2025.csv,464501968
+2025,WIND,hourly_WIND_2025.zip,https://aqs.epa.gov/aqsweb/airdata/hourly_WIND_2025.zip,87689116,84518738f120fd4f9a047fbdebb702a328ec628e5c082c20fea3720d59d595f0,hourly_WIND_2025.csv,2608133578

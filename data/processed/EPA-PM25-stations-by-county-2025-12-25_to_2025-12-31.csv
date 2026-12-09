@@ -1,0 +1,560 @@
+county_fips,county_or_equivalent,state,reporting_station_count,start_date_utc,end_date_utc
+01003,Baldwin,Alabama,1,2025-12-25,2025-12-31
+01027,Clay,Alabama,1,2025-12-25,2025-12-31
+01049,DeKalb,Alabama,1,2025-12-25,2025-12-31
+01055,Etowah,Alabama,1,2025-12-25,2025-12-31
+01073,Jefferson,Alabama,5,2025-12-25,2025-12-31
+01089,Madison,Alabama,1,2025-12-25,2025-12-31
+01097,Mobile,Alabama,1,2025-12-25,2025-12-31
+01101,Montgomery,Alabama,1,2025-12-25,2025-12-31
+01103,Morgan,Alabama,1,2025-12-25,2025-12-31
+01119,Sumter,Alabama,1,2025-12-25,2025-12-31
+01125,Tuscaloosa,Alabama,1,2025-12-25,2025-12-31
+02020,Anchorage,Alaska,1,2025-12-25,2025-12-31
+02090,Fairbanks North Star,Alaska,2,2025-12-25,2025-12-31
+02170,Matanuska-Susitna,Alaska,1,2025-12-25,2025-12-31
+04012,La Paz,Arizona,1,2025-12-25,2025-12-31
+04013,Maricopa,Arizona,8,2025-12-25,2025-12-31
+04019,Pima,Arizona,3,2025-12-25,2025-12-31
+04021,Pinal,Arizona,3,2025-12-25,2025-12-31
+04023,Santa Cruz,Arizona,1,2025-12-25,2025-12-31
+04027,Yuma,Arizona,1,2025-12-25,2025-12-31
+05119,Pulaski,Arkansas,1,2025-12-25,2025-12-31
+06007,Butte,California,1,2025-12-25,2025-12-31
+06009,Calaveras,California,1,2025-12-25,2025-12-31
+06011,Colusa,California,2,2025-12-25,2025-12-31
+06019,Fresno,California,6,2025-12-25,2025-12-31
+06023,Humboldt,California,1,2025-12-25,2025-12-31
+06025,Imperial,California,3,2025-12-25,2025-12-31
+06027,Inyo,California,5,2025-12-25,2025-12-31
+06029,Kern,California,3,2025-12-25,2025-12-31
+06031,Kings,California,2,2025-12-25,2025-12-31
+06037,Los Angeles,California,4,2025-12-25,2025-12-31
+06039,Madera,California,1,2025-12-25,2025-12-31
+06045,Mendocino,California,2,2025-12-25,2025-12-31
+06047,Merced,California,2,2025-12-25,2025-12-31
+06051,Mono,California,1,2025-12-25,2025-12-31
+06053,Monterey,California,3,2025-12-25,2025-12-31
+06057,Nevada,California,1,2025-12-25,2025-12-31
+06059,Orange,California,1,2025-12-25,2025-12-31
+06061,Placer,California,2,2025-12-25,2025-12-31
+06063,Plumas,California,2,2025-12-25,2025-12-31
+06065,Riverside,California,5,2025-12-25,2025-12-31
+06067,Sacramento,California,5,2025-12-25,2025-12-31
+06069,San Benito,California,1,2025-12-25,2025-12-31
+06071,San Bernardino,California,3,2025-12-25,2025-12-31
+06073,San Diego,California,10,2025-12-25,2025-12-31
+06077,San Joaquin,California,2,2025-12-25,2025-12-31
+06079,San Luis Obispo,California,4,2025-12-25,2025-12-31
+06083,Santa Barbara,California,6,2025-12-25,2025-12-31
+06087,Santa Cruz,California,2,2025-12-25,2025-12-31
+06089,Shasta,California,1,2025-12-25,2025-12-31
+06093,Siskiyou,California,1,2025-12-25,2025-12-31
+06099,Stanislaus,California,2,2025-12-25,2025-12-31
+06101,Sutter,California,1,2025-12-25,2025-12-31
+06103,Tehama,California,1,2025-12-25,2025-12-31
+06107,Tulare,California,2,2025-12-25,2025-12-31
+06111,Ventura,California,5,2025-12-25,2025-12-31
+06113,Yolo,California,1,2025-12-25,2025-12-31
+08001,Adams,Colorado,2,2025-12-25,2025-12-31
+08003,Alamosa,Colorado,1,2025-12-25,2025-12-31
+08005,Arapahoe,Colorado,1,2025-12-25,2025-12-31
+08007,Archuleta,Colorado,1,2025-12-25,2025-12-31
+08013,Boulder,Colorado,2,2025-12-25,2025-12-31
+08029,Delta,Colorado,1,2025-12-25,2025-12-31
+08031,Denver,Colorado,5,2025-12-25,2025-12-31
+08035,Douglas,Colorado,1,2025-12-25,2025-12-31
+08041,El Paso,Colorado,1,2025-12-25,2025-12-31
+08043,Fremont,Colorado,1,2025-12-25,2025-12-31
+08069,Larimer,Colorado,2,2025-12-25,2025-12-31
+08077,Mesa,Colorado,1,2025-12-25,2025-12-31
+08097,Pitkin,Colorado,1,2025-12-25,2025-12-31
+08099,Prowers,Colorado,1,2025-12-25,2025-12-31
+08101,Pueblo,Colorado,1,2025-12-25,2025-12-31
+08107,Routt,Colorado,1,2025-12-25,2025-12-31
+08113,San Miguel,Colorado,1,2025-12-25,2025-12-31
+08123,Weld,Colorado,2,2025-12-25,2025-12-31
+09001,Fairfield,Connecticut,2,2025-12-25,2025-12-31
+09003,Hartford,Connecticut,2,2025-12-25,2025-12-31
+09005,Litchfield,Connecticut,1,2025-12-25,2025-12-31
+09009,New Haven,Connecticut,2,2025-12-25,2025-12-31
+09011,New London,Connecticut,1,2025-12-25,2025-12-31
+10001,Kent,Delaware,2,2025-12-25,2025-12-31
+10003,New Castle,Delaware,5,2025-12-25,2025-12-31
+10005,Sussex,Delaware,1,2025-12-25,2025-12-31
+11001,District of Columbia,District Of Columbia,5,2025-12-25,2025-12-31
+12001,Alachua,Florida,1,2025-12-25,2025-12-31
+12009,Brevard,Florida,1,2025-12-25,2025-12-31
+12011,Broward,Florida,6,2025-12-25,2025-12-31
+12031,Duval,Florida,4,2025-12-25,2025-12-31
+12033,Escambia,Florida,1,2025-12-25,2025-12-31
+12057,Hillsborough,Florida,2,2025-12-25,2025-12-31
+12071,Lee,Florida,1,2025-12-25,2025-12-31
+12085,Martin,Florida,1,2025-12-25,2025-12-31
+12086,Miami-Dade,Florida,2,2025-12-25,2025-12-31
+12095,Orange,Florida,3,2025-12-25,2025-12-31
+12097,Osceola,Florida,1,2025-12-25,2025-12-31
+12099,Palm Beach,Florida,3,2025-12-25,2025-12-31
+12103,Pinellas,Florida,4,2025-12-25,2025-12-31
+12115,Sarasota,Florida,1,2025-12-25,2025-12-31
+12117,Seminole,Florida,1,2025-12-25,2025-12-31
+12127,Volusia,Florida,1,2025-12-25,2025-12-31
+13021,Bibb,Georgia,1,2025-12-25,2025-12-31
+13051,Chatham,Georgia,1,2025-12-25,2025-12-31
+13059,Clarke,Georgia,1,2025-12-25,2025-12-31
+13069,Coffee,Georgia,1,2025-12-25,2025-12-31
+13089,DeKalb,Georgia,1,2025-12-25,2025-12-31
+13127,Glynn,Georgia,1,2025-12-25,2025-12-31
+13153,Houston,Georgia,1,2025-12-25,2025-12-31
+13185,Lowndes,Georgia,1,2025-12-25,2025-12-31
+13245,Richmond,Georgia,1,2025-12-25,2025-12-31
+15001,Hawaii,Hawaii,10,2025-12-25,2025-12-31
+15003,Honolulu,Hawaii,3,2025-12-25,2025-12-31
+15009,Maui,Hawaii,2,2025-12-25,2025-12-31
+17019,Champaign,Illinois,2,2025-12-25,2025-12-31
+17031,Cook,Illinois,12,2025-12-25,2025-12-31
+17043,DuPage,Illinois,1,2025-12-25,2025-12-31
+17065,Hamilton,Illinois,1,2025-12-25,2025-12-31
+17083,Jersey,Illinois,1,2025-12-25,2025-12-31
+17089,Kane,Illinois,2,2025-12-25,2025-12-31
+17111,McHenry,Illinois,1,2025-12-25,2025-12-31
+17113,McLean,Illinois,1,2025-12-25,2025-12-31
+17115,Macon,Illinois,1,2025-12-25,2025-12-31
+17119,Madison,Illinois,4,2025-12-25,2025-12-31
+17143,Peoria,Illinois,1,2025-12-25,2025-12-31
+17157,Randolph,Illinois,1,2025-12-25,2025-12-31
+17161,Rock Island,Illinois,1,2025-12-25,2025-12-31
+17163,Saint Clair,Illinois,1,2025-12-25,2025-12-31
+17167,Sangamon,Illinois,1,2025-12-25,2025-12-31
+17197,Will,Illinois,2,2025-12-25,2025-12-31
+17201,Winnebago,Illinois,1,2025-12-25,2025-12-31
+18003,Allen,Indiana,1,2025-12-25,2025-12-31
+18005,Bartholomew,Indiana,1,2025-12-25,2025-12-31
+18019,Clark,Indiana,1,2025-12-25,2025-12-31
+18035,Delaware,Indiana,1,2025-12-25,2025-12-31
+18037,Dubois,Indiana,1,2025-12-25,2025-12-31
+18039,Elkhart,Indiana,1,2025-12-25,2025-12-31
+18043,Floyd,Indiana,1,2025-12-25,2025-12-31
+18055,Greene,Indiana,1,2025-12-25,2025-12-31
+18057,Hamilton,Indiana,1,2025-12-25,2025-12-31
+18065,Henry,Indiana,1,2025-12-25,2025-12-31
+18067,Howard,Indiana,1,2025-12-25,2025-12-31
+18089,Lake,Indiana,3,2025-12-25,2025-12-31
+18091,LaPorte,Indiana,1,2025-12-25,2025-12-31
+18095,Madison,Indiana,1,2025-12-25,2025-12-31
+18097,Marion,Indiana,3,2025-12-25,2025-12-31
+18105,Monroe,Indiana,1,2025-12-25,2025-12-31
+18127,Porter,Indiana,1,2025-12-25,2025-12-31
+18141,St. Joseph,Indiana,1,2025-12-25,2025-12-31
+18147,Spencer,Indiana,1,2025-12-25,2025-12-31
+18157,Tippecanoe,Indiana,1,2025-12-25,2025-12-31
+18163,Vanderburgh,Indiana,2,2025-12-25,2025-12-31
+18167,Vigo,Indiana,1,2025-12-25,2025-12-31
+18183,Whitley,Indiana,1,2025-12-25,2025-12-31
+19045,Clinton,Iowa,1,2025-12-25,2025-12-31
+19103,Johnson,Iowa,1,2025-12-25,2025-12-31
+19113,Linn,Iowa,2,2025-12-25,2025-12-31
+19153,Polk,Iowa,3,2025-12-25,2025-12-31
+19163,Scott,Iowa,1,2025-12-25,2025-12-31
+19187,Webster,Iowa,1,2025-12-25,2025-12-31
+20057,Ford,Kansas,1,2025-12-25,2025-12-31
+20091,Johnson,Kansas,1,2025-12-25,2025-12-31
+20133,Neosho,Kansas,1,2025-12-25,2025-12-31
+20173,Sedgwick,Kansas,1,2025-12-25,2025-12-31
+20177,Shawnee,Kansas,1,2025-12-25,2025-12-31
+20181,Sherman,Kansas,1,2025-12-25,2025-12-31
+20191,Sumner,Kansas,1,2025-12-25,2025-12-31
+20195,Trego,Kansas,1,2025-12-25,2025-12-31
+20209,Wyandotte,Kansas,1,2025-12-25,2025-12-31
+21013,Bell,Kentucky,1,2025-12-25,2025-12-31
+21019,Boyd,Kentucky,1,2025-12-25,2025-12-31
+21037,Campbell,Kentucky,1,2025-12-25,2025-12-31
+21043,Carter,Kentucky,1,2025-12-25,2025-12-31
+21047,Christian,Kentucky,2,2025-12-25,2025-12-31
+21059,Daviess,Kentucky,1,2025-12-25,2025-12-31
+21067,Fayette,Kentucky,1,2025-12-25,2025-12-31
+21093,Hardin,Kentucky,1,2025-12-25,2025-12-31
+21111,Jefferson,Kentucky,5,2025-12-25,2025-12-31
+21113,Jessamine,Kentucky,1,2025-12-25,2025-12-31
+21145,McCracken,Kentucky,1,2025-12-25,2025-12-31
+21193,Perry,Kentucky,1,2025-12-25,2025-12-31
+21195,Pike,Kentucky,1,2025-12-25,2025-12-31
+21199,Pulaski,Kentucky,1,2025-12-25,2025-12-31
+21227,Warren,Kentucky,1,2025-12-25,2025-12-31
+22019,Calcasieu,Louisiana,2,2025-12-25,2025-12-31
+22033,East Baton Rouge,Louisiana,1,2025-12-25,2025-12-31
+22051,Jefferson,Louisiana,2,2025-12-25,2025-12-31
+22071,Orleans,Louisiana,1,2025-12-25,2025-12-31
+22073,Ouachita,Louisiana,1,2025-12-25,2025-12-31
+22087,St. Bernard,Louisiana,1,2025-12-25,2025-12-31
+22121,West Baton Rouge,Louisiana,1,2025-12-25,2025-12-31
+23001,Androscoggin,Maine,1,2025-12-25,2025-12-31
+23003,Aroostook,Maine,3,2025-12-25,2025-12-31
+23005,Cumberland,Maine,1,2025-12-25,2025-12-31
+23009,Hancock,Maine,1,2025-12-25,2025-12-31
+23011,Kennebec,Maine,1,2025-12-25,2025-12-31
+23017,Oxford,Maine,1,2025-12-25,2025-12-31
+24005,Baltimore,Maryland,2,2025-12-25,2025-12-31
+24015,Cecil,Maryland,1,2025-12-25,2025-12-31
+24019,Dorchester,Maryland,1,2025-12-25,2025-12-31
+24023,Garrett,Maryland,1,2025-12-25,2025-12-31
+24025,Harford,Maryland,1,2025-12-25,2025-12-31
+24027,Howard,Maryland,1,2025-12-25,2025-12-31
+24029,Kent,Maryland,1,2025-12-25,2025-12-31
+24031,Montgomery,Maryland,1,2025-12-25,2025-12-31
+24033,Prince George's,Maryland,1,2025-12-25,2025-12-31
+24043,Washington,Maryland,1,2025-12-25,2025-12-31
+24510,Baltimore (City),Maryland,1,2025-12-25,2025-12-31
+25003,Berkshire,Massachusetts,2,2025-12-25,2025-12-31
+25005,Bristol,Massachusetts,1,2025-12-25,2025-12-31
+25009,Essex,Massachusetts,3,2025-12-25,2025-12-31
+25011,Franklin,Massachusetts,1,2025-12-25,2025-12-31
+25013,Hampden,Massachusetts,2,2025-12-25,2025-12-31
+25015,Hampshire,Massachusetts,1,2025-12-25,2025-12-31
+25017,Middlesex,Massachusetts,2,2025-12-25,2025-12-31
+25021,Norfolk,Massachusetts,1,2025-12-25,2025-12-31
+25023,Plymouth,Massachusetts,1,2025-12-25,2025-12-31
+25025,Suffolk,Massachusetts,5,2025-12-25,2025-12-31
+25027,Worcester,Massachusetts,2,2025-12-25,2025-12-31
+26005,Allegan,Michigan,1,2025-12-25,2025-12-31
+26017,Bay,Michigan,1,2025-12-25,2025-12-31
+26077,Kalamazoo,Michigan,1,2025-12-25,2025-12-31
+26081,Kent,Michigan,2,2025-12-25,2025-12-31
+26091,Lenawee,Michigan,1,2025-12-25,2025-12-31
+26099,Macomb,Michigan,1,2025-12-25,2025-12-31
+26101,Manistee,Michigan,1,2025-12-25,2025-12-31
+26103,Marquette,Michigan,1,2025-12-25,2025-12-31
+26113,Missaukee,Michigan,1,2025-12-25,2025-12-31
+26139,Ottawa,Michigan,1,2025-12-25,2025-12-31
+26147,St. Clair,Michigan,1,2025-12-25,2025-12-31
+26153,Schoolcraft,Michigan,1,2025-12-25,2025-12-31
+26161,Washtenaw,Michigan,1,2025-12-25,2025-12-31
+26163,Wayne,Michigan,9,2025-12-25,2025-12-31
+27003,Anoka,Minnesota,1,2025-12-25,2025-12-31
+27005,Becker,Minnesota,1,2025-12-25,2025-12-31
+27007,Beltrami,Minnesota,1,2025-12-25,2025-12-31
+27013,Blue Earth,Minnesota,1,2025-12-25,2025-12-31
+27017,Carlton,Minnesota,1,2025-12-25,2025-12-31
+27021,Cass,Minnesota,1,2025-12-25,2025-12-31
+27031,Cook,Minnesota,1,2025-12-25,2025-12-31
+27035,Crow Wing,Minnesota,1,2025-12-25,2025-12-31
+27037,Dakota,Minnesota,2,2025-12-25,2025-12-31
+27053,Hennepin,Minnesota,4,2025-12-25,2025-12-31
+27075,Lake,Minnesota,1,2025-12-25,2025-12-31
+27083,Lyon,Minnesota,1,2025-12-25,2025-12-31
+27109,Olmsted,Minnesota,1,2025-12-25,2025-12-31
+27115,Pine,Minnesota,1,2025-12-25,2025-12-31
+27123,Ramsey,Minnesota,1,2025-12-25,2025-12-31
+27137,Saint Louis,Minnesota,3,2025-12-25,2025-12-31
+27139,Scott,Minnesota,1,2025-12-25,2025-12-31
+27145,Stearns,Minnesota,1,2025-12-25,2025-12-31
+27171,Wright,Minnesota,1,2025-12-25,2025-12-31
+28011,Bolivar,Mississippi,1,2025-12-25,2025-12-31
+28033,DeSoto,Mississippi,1,2025-12-25,2025-12-31
+28035,Forrest,Mississippi,1,2025-12-25,2025-12-31
+28045,Hancock,Mississippi,1,2025-12-25,2025-12-31
+28047,Harrison,Mississippi,1,2025-12-25,2025-12-31
+28049,Hinds,Mississippi,2,2025-12-25,2025-12-31
+28059,Jackson,Mississippi,1,2025-12-25,2025-12-31
+29021,Buchanan,Missouri,1,2025-12-25,2025-12-31
+29037,Cass,Missouri,1,2025-12-25,2025-12-31
+29039,Cedar,Missouri,1,2025-12-25,2025-12-31
+29047,Clay,Missouri,1,2025-12-25,2025-12-31
+29077,Greene,Missouri,1,2025-12-25,2025-12-31
+29095,Jackson,Missouri,2,2025-12-25,2025-12-31
+29099,Jefferson,Missouri,1,2025-12-25,2025-12-31
+29189,Saint Louis,Missouri,1,2025-12-25,2025-12-31
+29510,St. Louis City,Missouri,4,2025-12-25,2025-12-31
+30001,Beaverhead,Montana,1,2025-12-25,2025-12-31
+30027,Fergus,Montana,1,2025-12-25,2025-12-31
+30029,Flathead,Montana,1,2025-12-25,2025-12-31
+30031,Gallatin,Montana,1,2025-12-25,2025-12-31
+30035,Glacier,Montana,1,2025-12-25,2025-12-31
+30041,Hill,Montana,1,2025-12-25,2025-12-31
+30049,Lewis and Clark,Montana,2,2025-12-25,2025-12-31
+30063,Missoula,Montana,2,2025-12-25,2025-12-31
+30071,Phillips,Montana,1,2025-12-25,2025-12-31
+30081,Ravalli,Montana,1,2025-12-25,2025-12-31
+30093,Silver Bow,Montana,1,2025-12-25,2025-12-31
+30099,Teton,Montana,1,2025-12-25,2025-12-31
+30111,Yellowstone,Montana,1,2025-12-25,2025-12-31
+31055,Douglas,Nebraska,2,2025-12-25,2025-12-31
+31079,Hall,Nebraska,1,2025-12-25,2025-12-31
+31153,Sarpy,Nebraska,1,2025-12-25,2025-12-31
+31157,Scotts Bluff,Nebraska,1,2025-12-25,2025-12-31
+31177,Washington,Nebraska,1,2025-12-25,2025-12-31
+32003,Clark,Nevada,14,2025-12-25,2025-12-31
+32005,Douglas,Nevada,1,2025-12-25,2025-12-31
+32031,Washoe,Nevada,4,2025-12-25,2025-12-31
+32510,Carson City,Nevada,1,2025-12-25,2025-12-31
+33001,Belknap,New Hampshire,1,2025-12-25,2025-12-31
+33005,Cheshire,New Hampshire,1,2025-12-25,2025-12-31
+33009,Grafton,New Hampshire,1,2025-12-25,2025-12-31
+33011,Hillsborough,New Hampshire,1,2025-12-25,2025-12-31
+33015,Rockingham,New Hampshire,2,2025-12-25,2025-12-31
+34001,Atlantic,New Jersey,2,2025-12-25,2025-12-31
+34003,Bergen,New Jersey,1,2025-12-25,2025-12-31
+34007,Camden,New Jersey,2,2025-12-25,2025-12-31
+34011,Cumberland,New Jersey,1,2025-12-25,2025-12-31
+34015,Gloucester,New Jersey,1,2025-12-25,2025-12-31
+34017,Hudson,New Jersey,2,2025-12-25,2025-12-31
+34019,Hunterdon,New Jersey,1,2025-12-25,2025-12-31
+34021,Mercer,New Jersey,2,2025-12-25,2025-12-31
+34023,Middlesex,New Jersey,1,2025-12-25,2025-12-31
+34029,Ocean,New Jersey,1,2025-12-25,2025-12-31
+34031,Passaic,New Jersey,1,2025-12-25,2025-12-31
+34039,Union,New Jersey,2,2025-12-25,2025-12-31
+34041,Warren,New Jersey,1,2025-12-25,2025-12-31
+35001,Bernalillo,New Mexico,6,2025-12-25,2025-12-31
+35013,Dona Ana,New Mexico,4,2025-12-25,2025-12-31
+35025,Lea,New Mexico,1,2025-12-25,2025-12-31
+35049,Santa Fe,New Mexico,1,2025-12-25,2025-12-31
+35055,Taos,New Mexico,1,2025-12-25,2025-12-31
+36001,Albany,New York,1,2025-12-25,2025-12-31
+36005,Bronx,New York,2,2025-12-25,2025-12-31
+36029,Erie,New York,2,2025-12-25,2025-12-31
+36031,Essex,New York,1,2025-12-25,2025-12-31
+36047,Kings,New York,2,2025-12-25,2025-12-31
+36055,Monroe,New York,2,2025-12-25,2025-12-31
+36059,Nassau,New York,1,2025-12-25,2025-12-31
+36061,New York,New York,2,2025-12-25,2025-12-31
+36067,Onondaga,New York,1,2025-12-25,2025-12-31
+36081,Queens,New York,2,2025-12-25,2025-12-31
+36085,Richmond,New York,1,2025-12-25,2025-12-31
+36101,Steuben,New York,1,2025-12-25,2025-12-31
+36103,Suffolk,New York,1,2025-12-25,2025-12-31
+37021,Buncombe,North Carolina,1,2025-12-25,2025-12-31
+37035,Catawba,North Carolina,1,2025-12-25,2025-12-31
+37051,Cumberland,North Carolina,1,2025-12-25,2025-12-31
+37057,Davidson,North Carolina,1,2025-12-25,2025-12-31
+37063,Durham,North Carolina,1,2025-12-25,2025-12-31
+37067,Forsyth,North Carolina,2,2025-12-25,2025-12-31
+37081,Guilford,North Carolina,1,2025-12-25,2025-12-31
+37101,Johnston,North Carolina,1,2025-12-25,2025-12-31
+37119,Mecklenburg,North Carolina,3,2025-12-25,2025-12-31
+37121,Mitchell,North Carolina,1,2025-12-25,2025-12-31
+37123,Montgomery,North Carolina,1,2025-12-25,2025-12-31
+37129,New Hanover,North Carolina,1,2025-12-25,2025-12-31
+37131,Northampton,North Carolina,1,2025-12-25,2025-12-31
+37147,Pitt,North Carolina,1,2025-12-25,2025-12-31
+37159,Rowan,North Carolina,1,2025-12-25,2025-12-31
+37173,Swain,North Carolina,1,2025-12-25,2025-12-31
+37183,Wake,North Carolina,2,2025-12-25,2025-12-31
+38007,Billings,North Dakota,1,2025-12-25,2025-12-31
+38013,Burke,North Dakota,1,2025-12-25,2025-12-31
+38015,Burleigh,North Dakota,1,2025-12-25,2025-12-31
+38017,Cass,North Dakota,1,2025-12-25,2025-12-31
+38025,Dunn,North Dakota,1,2025-12-25,2025-12-31
+38053,McKenzie,North Dakota,1,2025-12-25,2025-12-31
+38057,Mercer,North Dakota,1,2025-12-25,2025-12-31
+38065,Oliver,North Dakota,1,2025-12-25,2025-12-31
+38101,Ward,North Dakota,1,2025-12-25,2025-12-31
+39003,Allen,Ohio,1,2025-12-25,2025-12-31
+39009,Athens,Ohio,1,2025-12-25,2025-12-31
+39017,Butler,Ohio,4,2025-12-25,2025-12-31
+39023,Clark,Ohio,1,2025-12-25,2025-12-31
+39035,Cuyahoga,Ohio,6,2025-12-25,2025-12-31
+39049,Franklin,Ohio,4,2025-12-25,2025-12-31
+39061,Hamilton,Ohio,5,2025-12-25,2025-12-31
+39081,Jefferson,Ohio,1,2025-12-25,2025-12-31
+39085,Lake,Ohio,1,2025-12-25,2025-12-31
+39087,Lawrence,Ohio,1,2025-12-25,2025-12-31
+39095,Lucas,Ohio,3,2025-12-25,2025-12-31
+39099,Mahoning,Ohio,1,2025-12-25,2025-12-31
+39103,Medina,Ohio,1,2025-12-25,2025-12-31
+39113,Montgomery,Ohio,1,2025-12-25,2025-12-31
+39145,Scioto,Ohio,2,2025-12-25,2025-12-31
+39151,Stark,Ohio,2,2025-12-25,2025-12-31
+39153,Summit,Ohio,1,2025-12-25,2025-12-31
+39155,Trumbull,Ohio,1,2025-12-25,2025-12-31
+40019,Carter,Oklahoma,1,2025-12-25,2025-12-31
+40027,Cleveland,Oklahoma,1,2025-12-25,2025-12-31
+40031,Comanche,Oklahoma,1,2025-12-25,2025-12-31
+40043,Dewey,Oklahoma,1,2025-12-25,2025-12-31
+40071,Kay,Oklahoma,1,2025-12-25,2025-12-31
+40109,Oklahoma,Oklahoma,2,2025-12-25,2025-12-31
+40115,Ottawa,Oklahoma,2,2025-12-25,2025-12-31
+40121,Pittsburg,Oklahoma,1,2025-12-25,2025-12-31
+40143,Tulsa,Oklahoma,2,2025-12-25,2025-12-31
+41013,Crook,Oregon,1,2025-12-25,2025-12-31
+41017,Deschutes,Oregon,1,2025-12-25,2025-12-31
+41025,Harney,Oregon,1,2025-12-25,2025-12-31
+41029,Jackson,Oregon,1,2025-12-25,2025-12-31
+41033,Josephine,Oregon,1,2025-12-25,2025-12-31
+41035,Klamath,Oregon,1,2025-12-25,2025-12-31
+41037,Lake,Oregon,1,2025-12-25,2025-12-31
+41039,Lane,Oregon,6,2025-12-25,2025-12-31
+41047,Marion,Oregon,1,2025-12-25,2025-12-31
+41051,Multnomah,Oregon,1,2025-12-25,2025-12-31
+41067,Washington,Oregon,2,2025-12-25,2025-12-31
+42001,Adams,Pennsylvania,1,2025-12-25,2025-12-31
+42003,Allegheny,Pennsylvania,8,2025-12-25,2025-12-31
+42005,Armstrong,Pennsylvania,1,2025-12-25,2025-12-31
+42007,Beaver,Pennsylvania,1,2025-12-25,2025-12-31
+42011,Berks,Pennsylvania,1,2025-12-25,2025-12-31
+42013,Blair,Pennsylvania,1,2025-12-25,2025-12-31
+42015,Bradford,Pennsylvania,1,2025-12-25,2025-12-31
+42021,Cambria,Pennsylvania,1,2025-12-25,2025-12-31
+42027,Centre,Pennsylvania,1,2025-12-25,2025-12-31
+42029,Chester,Pennsylvania,1,2025-12-25,2025-12-31
+42041,Cumberland,Pennsylvania,1,2025-12-25,2025-12-31
+42043,Dauphin,Pennsylvania,2,2025-12-25,2025-12-31
+42045,Delaware,Pennsylvania,2,2025-12-25,2025-12-31
+42049,Erie,Pennsylvania,1,2025-12-25,2025-12-31
+42051,Fayette,Pennsylvania,1,2025-12-25,2025-12-31
+42059,Greene,Pennsylvania,1,2025-12-25,2025-12-31
+42063,Indiana,Pennsylvania,1,2025-12-25,2025-12-31
+42069,Lackawanna,Pennsylvania,1,2025-12-25,2025-12-31
+42071,Lancaster,Pennsylvania,2,2025-12-25,2025-12-31
+42075,Lebanon,Pennsylvania,1,2025-12-25,2025-12-31
+42077,Lehigh,Pennsylvania,1,2025-12-25,2025-12-31
+42081,Lycoming,Pennsylvania,1,2025-12-25,2025-12-31
+42085,Mercer,Pennsylvania,1,2025-12-25,2025-12-31
+42089,Monroe,Pennsylvania,1,2025-12-25,2025-12-31
+42091,Montgomery,Pennsylvania,1,2025-12-25,2025-12-31
+42095,Northampton,Pennsylvania,1,2025-12-25,2025-12-31
+42101,Philadelphia,Pennsylvania,6,2025-12-25,2025-12-31
+42115,Susquehanna,Pennsylvania,1,2025-12-25,2025-12-31
+42117,Tioga,Pennsylvania,1,2025-12-25,2025-12-31
+42123,Warren,Pennsylvania,1,2025-12-25,2025-12-31
+42125,Washington,Pennsylvania,3,2025-12-25,2025-12-31
+42129,Westmoreland,Pennsylvania,1,2025-12-25,2025-12-31
+42131,Wyoming,Pennsylvania,1,2025-12-25,2025-12-31
+42133,York,Pennsylvania,1,2025-12-25,2025-12-31
+44003,Kent,Rhode Island,1,2025-12-25,2025-12-31
+44007,Providence,Rhode Island,4,2025-12-25,2025-12-31
+44009,Washington,Rhode Island,1,2025-12-25,2025-12-31
+45019,Charleston,South Carolina,2,2025-12-25,2025-12-31
+45025,Chesterfield,South Carolina,1,2025-12-25,2025-12-31
+45037,Edgefield,South Carolina,1,2025-12-25,2025-12-31
+45041,Florence,South Carolina,1,2025-12-25,2025-12-31
+45045,Greenville,South Carolina,1,2025-12-25,2025-12-31
+45079,Richland,South Carolina,2,2025-12-25,2025-12-31
+45083,Spartanburg,South Carolina,1,2025-12-25,2025-12-31
+45091,York,South Carolina,1,2025-12-25,2025-12-31
+46011,Brookings,South Dakota,1,2025-12-25,2025-12-31
+46013,Brown,South Dakota,1,2025-12-25,2025-12-31
+46027,Clay,South Dakota,1,2025-12-25,2025-12-31
+46029,Codington,South Dakota,1,2025-12-25,2025-12-31
+46033,Custer,South Dakota,1,2025-12-25,2025-12-31
+46065,Hughes,South Dakota,1,2025-12-25,2025-12-31
+46071,Jackson,South Dakota,1,2025-12-25,2025-12-31
+46099,Minnehaha,South Dakota,1,2025-12-25,2025-12-31
+46103,Pennington,South Dakota,1,2025-12-25,2025-12-31
+47009,Blount,Tennessee,2,2025-12-25,2025-12-31
+47037,Davidson,Tennessee,2,2025-12-25,2025-12-31
+47045,Dyer,Tennessee,1,2025-12-25,2025-12-31
+47093,Knox,Tennessee,3,2025-12-25,2025-12-31
+47099,Lawrence,Tennessee,1,2025-12-25,2025-12-31
+47105,Loudon,Tennessee,1,2025-12-25,2025-12-31
+47107,McMinn,Tennessee,1,2025-12-25,2025-12-31
+47113,Madison,Tennessee,1,2025-12-25,2025-12-31
+47119,Maury,Tennessee,1,2025-12-25,2025-12-31
+47125,Montgomery,Tennessee,1,2025-12-25,2025-12-31
+47141,Putnam,Tennessee,1,2025-12-25,2025-12-31
+47145,Roane,Tennessee,1,2025-12-25,2025-12-31
+47157,Shelby,Tennessee,1,2025-12-25,2025-12-31
+47163,Sullivan,Tennessee,1,2025-12-25,2025-12-31
+47165,Sumner,Tennessee,1,2025-12-25,2025-12-31
+48013,Atascosa,Texas,1,2025-12-25,2025-12-31
+48027,Bell,Texas,1,2025-12-25,2025-12-31
+48029,Bexar,Texas,5,2025-12-25,2025-12-31
+48037,Bowie,Texas,1,2025-12-25,2025-12-31
+48041,Brazos,Texas,1,2025-12-25,2025-12-31
+48043,Brewster,Texas,1,2025-12-25,2025-12-31
+48061,Cameron,Texas,2,2025-12-25,2025-12-31
+48113,Dallas,Texas,1,2025-12-25,2025-12-31
+48121,Denton,Texas,1,2025-12-25,2025-12-31
+48135,Ector,Texas,1,2025-12-25,2025-12-31
+48141,El Paso,Texas,4,2025-12-25,2025-12-31
+48167,Galveston,Texas,1,2025-12-25,2025-12-31
+48201,Harris,Texas,12,2025-12-25,2025-12-31
+48203,Harrison,Texas,1,2025-12-25,2025-12-31
+48215,Hidalgo,Texas,2,2025-12-25,2025-12-31
+48245,Jefferson,Texas,2,2025-12-25,2025-12-31
+48257,Kaufman,Texas,1,2025-12-25,2025-12-31
+48303,Lubbock,Texas,1,2025-12-25,2025-12-31
+48323,Maverick,Texas,1,2025-12-25,2025-12-31
+48339,Montgomery,Texas,1,2025-12-25,2025-12-31
+48349,Navarro,Texas,1,2025-12-25,2025-12-31
+48355,Nueces,Texas,2,2025-12-25,2025-12-31
+48361,Orange,Texas,1,2025-12-25,2025-12-31
+48375,Potter,Texas,1,2025-12-25,2025-12-31
+48439,Tarrant,Texas,3,2025-12-25,2025-12-31
+48453,Travis,Texas,4,2025-12-25,2025-12-31
+48479,Webb,Texas,1,2025-12-25,2025-12-31
+49003,Box Elder,Utah,1,2025-12-25,2025-12-31
+49005,Cache,Utah,1,2025-12-25,2025-12-31
+49007,Carbon,Utah,1,2025-12-25,2025-12-31
+49011,Davis,Utah,1,2025-12-25,2025-12-31
+49013,Duchesne,Utah,1,2025-12-25,2025-12-31
+49019,Grand,Utah,1,2025-12-25,2025-12-31
+49021,Iron,Utah,1,2025-12-25,2025-12-31
+49035,Salt Lake,Utah,9,2025-12-25,2025-12-31
+49045,Tooele,Utah,1,2025-12-25,2025-12-31
+49047,Uintah,Utah,1,2025-12-25,2025-12-31
+49049,Utah,Utah,2,2025-12-25,2025-12-31
+49051,Wasatch,Utah,1,2025-12-25,2025-12-31
+49053,Washington,Utah,1,2025-12-25,2025-12-31
+49057,Weber,Utah,1,2025-12-25,2025-12-31
+50003,Bennington,Vermont,1,2025-12-25,2025-12-31
+50007,Chittenden,Vermont,1,2025-12-25,2025-12-31
+50021,Rutland,Vermont,1,2025-12-25,2025-12-31
+51003,Albemarle,Virginia,1,2025-12-25,2025-12-31
+51036,Charles,Virginia,1,2025-12-25,2025-12-31
+51041,Chesterfield,Virginia,1,2025-12-25,2025-12-31
+51059,Fairfax,Virginia,2,2025-12-25,2025-12-31
+51069,Frederick,Virginia,1,2025-12-25,2025-12-31
+51087,Henrico,Virginia,2,2025-12-25,2025-12-31
+51107,Loudoun,Virginia,1,2025-12-25,2025-12-31
+51113,Madison,Virginia,1,2025-12-25,2025-12-31
+51161,Roanoke,Virginia,1,2025-12-25,2025-12-31
+51165,Rockingham,Virginia,1,2025-12-25,2025-12-31
+51650,Hampton City,Virginia,1,2025-12-25,2025-12-31
+51710,Norfolk City,Virginia,1,2025-12-25,2025-12-31
+51760,Richmond City,Virginia,1,2025-12-25,2025-12-31
+51810,Virginia Beach City,Virginia,1,2025-12-25,2025-12-31
+53011,Clark,Washington,1,2025-12-25,2025-12-31
+53033,King,Washington,6,2025-12-25,2025-12-31
+53035,Kitsap,Washington,1,2025-12-25,2025-12-31
+53037,Kittitas,Washington,1,2025-12-25,2025-12-31
+53047,Okanogan,Washington,1,2025-12-25,2025-12-31
+53053,Pierce,Washington,2,2025-12-25,2025-12-31
+53057,Skagit,Washington,1,2025-12-25,2025-12-31
+53061,Snohomish,Washington,3,2025-12-25,2025-12-31
+53063,Spokane,Washington,1,2025-12-25,2025-12-31
+53065,Stevens,Washington,1,2025-12-25,2025-12-31
+53067,Thurston,Washington,1,2025-12-25,2025-12-31
+53073,Whatcom,Washington,1,2025-12-25,2025-12-31
+53077,Yakima,Washington,3,2025-12-25,2025-12-31
+54011,Cabell,West Virginia,1,2025-12-25,2025-12-31
+54029,Hancock,West Virginia,1,2025-12-25,2025-12-31
+54039,Kanawha,West Virginia,1,2025-12-25,2025-12-31
+55003,Ashland,Wisconsin,1,2025-12-25,2025-12-31
+55009,Brown,Wisconsin,1,2025-12-25,2025-12-31
+55025,Dane,Wisconsin,2,2025-12-25,2025-12-31
+55027,Dodge,Wisconsin,1,2025-12-25,2025-12-31
+55035,Eau Claire,Wisconsin,1,2025-12-25,2025-12-31
+55041,Forest,Wisconsin,1,2025-12-25,2025-12-31
+55043,Grant,Wisconsin,1,2025-12-25,2025-12-31
+55053,Jackson,Wisconsin,1,2025-12-25,2025-12-31
+55059,Kenosha,Wisconsin,1,2025-12-25,2025-12-31
+55073,Marathon,Wisconsin,1,2025-12-25,2025-12-31
+55079,Milwaukee,Wisconsin,2,2025-12-25,2025-12-31
+55081,Monroe,Wisconsin,1,2025-12-25,2025-12-31
+55087,Outagamie,Wisconsin,1,2025-12-25,2025-12-31
+55089,Ozaukee,Wisconsin,1,2025-12-25,2025-12-31
+55111,Sauk,Wisconsin,1,2025-12-25,2025-12-31
+55133,Waukesha,Wisconsin,1,2025-12-25,2025-12-31
+56001,Albany,Wyoming,1,2025-12-25,2025-12-31
+56005,Campbell,Wyoming,2,2025-12-25,2025-12-31
+56007,Carbon,Wyoming,1,2025-12-25,2025-12-31
+56013,Fremont,Wyoming,4,2025-12-25,2025-12-31
+56021,Laramie,Wyoming,1,2025-12-25,2025-12-31
+56025,Natrona,Wyoming,1,2025-12-25,2025-12-31
+56029,Park,Wyoming,1,2025-12-25,2025-12-31
+56033,Sheridan,Wyoming,1,2025-12-25,2025-12-31
+56035,Sublette,Wyoming,1,2025-12-25,2025-12-31
+56037,Sweetwater,Wyoming,1,2025-12-25,2025-12-31
+56039,Teton,Wyoming,2,2025-12-25,2025-12-31
+56043,Washakie,Wyoming,1,2025-12-25,2025-12-31
